@@ -1,6 +1,5 @@
 # Safe OS for Windows
 
-This Electron desktop app opens the live Safe OS website at <https://safe-os.netlify.app/>. It does not bundle or recreate the website and requires an internet connection.
 
 ## Install dependencies
 
